@@ -1,0 +1,16 @@
+{
+  "start_year":      2026,
+  "end_year":        2073,
+  "year_of_cashout": 2056,
+  "num_sims":        4000,
+  "yearly_pension":  120,
+  "yearly_deposit":  120,
+  "savings_growth_rate":       0.04,
+  "savings_growth_volatility": 0.12,
+  "start_savings":   60,
+  "income_growth_rate": 0.02,
+  "clamp_at_zero": true,
+  "fee_annual": 0.008,
+  "seed": 137,
+  "ruin_risk_percent": 1
+}
